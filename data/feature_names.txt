@@ -1,0 +1,27 @@
+gender
+seniorcitizen
+partner
+dependents
+tenure
+phoneservice
+multiplelines
+onlinesecurity
+onlinebackup
+deviceprotection
+techsupport
+streamingtv
+streamingmovies
+paperlessbilling
+monthlycharges
+totalcharges
+avg_monthly_spend
+service_count
+charge_per_tenure
+has_premium_support
+contract_encoded
+internetservice_encoded
+payment_Credit card (automatic)
+payment_Electronic check
+payment_Mailed check
+tenure_grp_established
+tenure_grp_loyal

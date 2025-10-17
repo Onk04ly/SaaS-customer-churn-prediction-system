@@ -1,0 +1,36 @@
+SaaS CHURN PREDICTION - MODEL EVALUATION REPORT
+============================================================
+
+CLASSIFICATION METRICS
+------------------------------
+Optimal Threshold: 0.500
+Accuracy:  0.680
+Precision: 0.662
+Recall:    0.884
+F1-Score:  0.757
+AUC-ROC:   0.752
+
+CONFUSION MATRIX
+--------------------
+True Negatives:  193
+False Positives: 269
+False Negatives: 69
+True Positives:  526
+
+DERIVED METRICS
+--------------------
+Sensitivity (Recall): 0.884
+Specificity:          0.418
+False Positive Rate:  0.582
+False Negative Rate:  0.116
+
+DETAILED CLASSIFICATION REPORT
+-----------------------------------
+              precision    recall  f1-score   support
+
+    No Churn       0.74      0.42      0.53       462
+       Churn       0.66      0.88      0.76       595
+
+    accuracy                           0.68      1057
+   macro avg       0.70      0.65      0.64      1057
+weighted avg       0.69      0.68      0.66      1057

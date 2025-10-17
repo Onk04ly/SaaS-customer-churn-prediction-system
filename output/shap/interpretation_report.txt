@@ -1,0 +1,72 @@
+======================================================================
+SHAP INTERPRETATION REPORT
+======================================================================
+
+Base Value (Expected Model Output): 0.4930
+Number of Samples Analyzed: 500
+Number of Features: 27
+
+======================================================================
+TOP 10 MOST IMPORTANT FEATURES FOR CHURN PREDICTION
+======================================================================
+
+1. charge_per_tenure
+   Mean Absolute Impact: 0.0532
+   Average Direction: DECREASES churn probability
+   Mean SHAP Value: -0.0341
+
+2. dependents
+   Mean Absolute Impact: 0.0304
+   Average Direction: DECREASES churn probability
+   Mean SHAP Value: -0.0078
+
+3. internetservice_encoded
+   Mean Absolute Impact: 0.0247
+   Average Direction: DECREASES churn probability
+   Mean SHAP Value: -0.0042
+
+4. payment_Electronic check
+   Mean Absolute Impact: 0.0204
+   Average Direction: DECREASES churn probability
+   Mean SHAP Value: -0.0009
+
+5. monthlycharges
+   Mean Absolute Impact: 0.0163
+   Average Direction: DECREASES churn probability
+   Mean SHAP Value: -0.0009
+
+6. contract_encoded
+   Mean Absolute Impact: 0.0130
+   Average Direction: DECREASES churn probability
+   Mean SHAP Value: -0.0055
+
+7. paperlessbilling
+   Mean Absolute Impact: 0.0079
+   Average Direction: DECREASES churn probability
+   Mean SHAP Value: -0.0011
+
+8. seniorcitizen
+   Mean Absolute Impact: 0.0067
+   Average Direction: INCREASES churn probability
+   Mean SHAP Value: 0.0039
+
+9. multiplelines
+   Mean Absolute Impact: 0.0047
+   Average Direction: INCREASES churn probability
+   Mean SHAP Value: 0.0020
+
+10. phoneservice
+   Mean Absolute Impact: 0.0045
+   Average Direction: DECREASES churn probability
+   Mean SHAP Value: -0.0006
+
+======================================================================
+INTERPRETATION GUIDE
+======================================================================
+
+- Positive SHAP values (red) push predictions toward churn (1)
+- Negative SHAP values (blue) push predictions away from churn (0)
+- Larger absolute values indicate stronger feature influence
+- Features at top of summary plot are most important globally
+
+======================================================================
